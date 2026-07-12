@@ -22,10 +22,6 @@ This project is an interactive Power BI dashboard developed to analyze Super Sto
 ## Dataset
 Sample Super Store Sales Dataset
 
-## Dashboard Preview
-
-![Dashboard](images/dashboard.png)
-
 ## Key Insights
 - Total Sales: 522K
 - Total Profit: 68K
